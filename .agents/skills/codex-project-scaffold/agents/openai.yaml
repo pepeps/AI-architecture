@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Project Scaffold"
+  short_description: "Scaffold a Codex-first repo layout"
+  default_prompt: "Use $codex-project-scaffold to add a Codex-first project structure to this repository."
